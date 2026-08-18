@@ -1,11 +1,7 @@
-import {
-  GitHubIcon,
-  LinkedInIcon,
-  XIcon,
-  YouTubeIcon,
-} from "@/components/icons";
+import { GitHubIcon, LinkedInIcon, YouTubeIcon } from "@/components/icons";
+import type { ResumeData } from "./types";
 
-export const RESUME_DATA = {
+export const RESUME_DATA: ResumeData = {
   name: "Rouven Lührs",
   initials: "RL",
   location: "World",
@@ -31,11 +27,6 @@ export const RESUME_DATA = {
         icon: LinkedInIcon,
       },
       {
-        name: "Twitter",
-        url: "https://twitter.com/truenevo",
-        icon: XIcon,
-      },
-      {
         name: "YouTube",
         url: "https://www.youtube.com/channel/UCF5p-sUVFges9QqO_48eYBQ",
         icon: YouTubeIcon,
@@ -55,7 +46,7 @@ export const RESUME_DATA = {
       company: "arlou",
       link: "https://arlou.dev",
       badges: ["Freelance", "AI Agents", "Founder"],
-      title: "Freelance Developer",
+      title: "Freelance Developer & AI Consultant",
       start: "2025",
       end: "present",
       description:
@@ -101,7 +92,6 @@ export const RESUME_DATA = {
     },
     {
       company: "fewclicks",
-      link: "https://fewclicks.io",
       badges: ["Intern"],
       title: "Development Intern",
       start: "2017",
@@ -205,4 +195,4 @@ export const RESUME_DATA = {
         "AI-powered relationship advice app, live on the App Store.",
     },
   ],
-} as const;
+};
