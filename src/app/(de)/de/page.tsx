@@ -4,8 +4,8 @@ import { Resume } from "@/components/resume";
 import { RESUME_DATA_DE } from "@/data/resume-data.de";
 
 export const metadata: Metadata = {
-  title: `${RESUME_DATA_DE.name} | ${RESUME_DATA_DE.about}`,
-  description: RESUME_DATA_DE.summary,
+  title: RESUME_DATA_DE.metaTitle,
+  description: RESUME_DATA_DE.metaDescription,
   alternates: {
     canonical: "/de",
     languages: {

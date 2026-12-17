@@ -7,9 +7,12 @@ export const RESUME_DATA: ResumeData = {
   location: "World",
   locationLink: "https://www.google.com/maps/place/Earth",
   about:
-    "Full-stack developer shipping AI agents and cross-platform apps for businesses.",
+    "Technical founder. I help teams put software and AI to work.",
   summary:
-    "Been shipping production software for 8+ years. Full-stack web (React, Angular, Node.js), cross-platform mobile with Flutter, and AI in products since 2018. Led teams from kickoff to ship along the way.\n\nWhen I'm not coding, I'm behind a camera. Photo and video are the other half of how I see the world, and most of it happens on the move. Digital nomad life, so wherever I land tends to shape what I make.\n\nThese days I run arlou, where I build custom AI agents for businesses that want to put the tech to real work.",
+    "I have shipped production software for 8 years. Full-stack web (React, Angular, Node.js), cross-platform apps with Flutter, and AI in products since 2018. I have led teams of 6 to 12 from kickoff to the release that went live.\n\nI translate what software and AI can do now into systems a team runs. A patient app that sends the treating doctor an automated report. A chatbot over an internal knowledge base. Internal tools for companies outside the software industry.\n\nI run arlou. I map what is worth building, take it from design to production, and keep it running. You talk to the person who builds it. Write to rouven@luehrs.dev, or start at arlou.",
+  metaTitle: "Rouven Lührs | Technical founder",
+  metaDescription:
+    "Technical founder with 8 years of production software. I run arlou: map what is worth building, ship it, and keep it running.",
   avatarUrl: "profilepic.png",
   personalWebsiteUrl: "https://luehrs.dev",
   contact: {
@@ -45,18 +48,17 @@ export const RESUME_DATA: ResumeData = {
     {
       company: "arlou",
       link: "https://arlou.dev",
-      badges: ["Freelance", "AI Agents", "Founder"],
-      title: "Freelance Developer & AI Consultant",
+      badges: ["AI Agents", "Studio"],
+      title: "Founder",
       start: "2025",
       end: "present",
       description:
-        "One-person AI agent studio. I design, build, ship, and maintain custom AI agents for businesses.",
+        "I run arlou, a one-person studio. I map what is worth building, take it from design to production, and keep it running. Custom AI agents, and the software around them.",
       highlights: [
-        "Still working with Amgen on Onkobutler, a cancer patient companion app I first built during my bytabo years and now maintain freelance.",
-        "Mensorai: Chrome extension for active learning from YouTube. Research agent, video chat, RAG over a saved library, summaries and quizzes.",
-        "ClaryAI: AI-powered relationship advice app, live on the App Store.",
+        "Onkobutler (Amgen): the cancer patient companion I led at bytabo. Therapy tracking, a vitals journal, and automated PDF reports to treating doctors. I still maintain it.",
+        "Mensorai: Chrome extension for active learning from YouTube. Research agent, chat over the video, retrieval across a saved library, summaries and quizzes.",
+        "ClaryAI: relationship advice app, live on the App Store.",
         "Pharma Trainer: Flutter learning app for medical students studying pharmaceutics.",
-        "Stack: TypeScript, Node.js, React, Flutter, Python.",
       ],
     },
     {
@@ -67,16 +69,16 @@ export const RESUME_DATA: ResumeData = {
       start: "2019",
       end: "2025",
       description:
-        "Led technical delivery on client projects across mobile (Flutter) and web (React, Angular, Node.js). Ran teams of 6 to 12 as technical project manager.",
+        "Led technical delivery on client systems across mobile (Flutter) and web (React, Angular, Node.js). Ran teams of 6 to 12 as technical project manager, from kickoff to the release that went live.",
       highlights: [
-        "Onkobutler (Amgen, 2019–2025): cancer patient companion app. Therapy tracking, vitals journal, automated PDF reports sent to doctors. Flutter, Node.js, Firebase, MongoDB. Team of 10. Still ongoing, now freelance.",
-        "Dabeipackzettel (Dr. Pfleger, 2019–2022): digitizing pharmaceutical package inserts. Led a 12-person team over 2.5 years.",
+        "Onkobutler (Amgen, 2019–2025): companion app for cancer patients. Therapy tracking, a vitals journal, and automated PDF reports to treating doctors. Flutter, Node.js, Firebase, MongoDB. Team of 10. Still running. I maintain it.",
+        "Dabeipackzettel (Dr. Pfleger, 2019–2022): pharmaceutical package inserts, digitized. Led a 12-person team over 2.5 years.",
         "Conia (2022–2025): employee communication platform for mid-sized companies. Flutter, Django, Wagtail, Firebase. Team of 6.",
         "LEGO Brick Flash App (2019): seasonal campaign app for LEGO promotions and coupons. Flutter, Firebase. Team of 10.",
         "Fitness nutrition app (2020–2022): algorithmic meal recommendations for sport. Flutter, Node.js, MongoDB. Team of 10.",
-        "\"Paul\" chatbot (2019): AI chatbot searching an internal knowledge base for a healthcare client. IBM Watson, Node.js, AWS. Team of 10. My first AI work in production.",
+        "\"Paul\" chatbot (2019): AI chatbot over an internal knowledge base for a healthcare client. IBM Watson, Node.js, AWS. Team of 10. The first AI system I shipped to production.",
         "Bosch (2018): tablet-first shortcut configurator with admin panel. Angular, Node.js, MongoDB, Electron. Team of 8.",
-        "Belsana (2019): knowledge management tool for product data search. Angular, Node.js, MongoDB, ElasticSearch, Docker. Team of 7.",
+        "Belsana (2019): knowledge management so the team could search product data. Angular, Node.js, MongoDB, ElasticSearch, Docker. Team of 7.",
         "Brose (2019): location data visualization dashboard. Angular, Node.js, MongoDB. Team of 6.",
       ],
     },
@@ -125,7 +127,7 @@ export const RESUME_DATA: ResumeData = {
     {
       title: "arlou",
       techStack: [
-        "Company",
+        "Studio",
         "AI Agents",
         "Claude",
         "Node.js",
@@ -133,7 +135,7 @@ export const RESUME_DATA: ResumeData = {
         "TypeScript",
       ],
       description:
-        "One-person studio building and maintaining custom AI agents for businesses.",
+        "The studio. I map what is worth building, ship it, and keep it running. Custom AI agents included.",
       link: {
         label: "arlou.dev",
         href: "https://arlou.dev",
@@ -149,7 +151,7 @@ export const RESUME_DATA: ResumeData = {
         "TypeScript",
       ],
       description:
-        "Chrome extension for active learning from YouTube. Research agent, video chat, RAG over a saved library, summaries and quizzes.",
+        "YouTube as active study. Research agent, chat over the video, retrieval across a saved library, summaries and quizzes.",
       link: {
         label: "mensorai.com",
         href: "https://mensorai.com",
@@ -166,7 +168,7 @@ export const RESUME_DATA: ResumeData = {
         "MongoDB",
       ],
       description:
-        "Cancer patient companion for Amgen. Therapy tracking, vitals journal, automated PDF reports sent to treating doctors. Ongoing since 2019.",
+        "Companion for cancer patients at Amgen. Therapy and vitals stay with the patient. Treating doctors get an automated PDF. In production since 2019.",
       link: {
         label: "onkobutler",
         href: "https://onkobutler.de/",
@@ -176,13 +178,13 @@ export const RESUME_DATA: ResumeData = {
       title: "Dabeipackzettel (Dr. Pfleger)",
       techStack: ["Team Lead", "App", "Flutter", "Node.js", "Azure"],
       description:
-        "Digitizing pharmaceutical package inserts. Led a 12-person team over 2.5 years.",
+        "Pharmaceutical package inserts, digitized. Led a 12-person team for 2.5 years.",
     },
     {
       title: "Conia",
       techStack: ["Team Lead", "App", "Flutter", "Django", "Firebase"],
       description:
-        "Employee communication platform for mid-sized companies. Built at bytabo with a team of 6.",
+        "Employee communication for mid-sized companies. Shipped at bytabo with a team of 6.",
       link: {
         label: "conia",
         href: "https://conia.app/",
@@ -190,9 +192,8 @@ export const RESUME_DATA: ResumeData = {
     },
     {
       title: "ClaryAI",
-      techStack: ["Side Project", "App", "Flutter", "AI"],
-      description:
-        "AI-powered relationship advice app, live on the App Store.",
+      techStack: ["Product", "App", "Flutter", "AI"],
+      description: "Relationship advice app, live on the App Store.",
     },
   ],
 };

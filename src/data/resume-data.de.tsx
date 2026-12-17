@@ -7,9 +7,12 @@ export const RESUME_DATA_DE: ResumeData = {
   location: "Weltweit",
   locationLink: "https://www.google.com/maps/place/Earth",
   about:
-    "Full-Stack-Entwickler. Ich baue KI-Agenten und Cross-Platform-Apps für Unternehmen.",
+    "Technischer Gründer. Ich helfe Teams, Software und KI konkret einzusetzen.",
   summary:
-    "Ich baue seit über 8 Jahren Software, die in Produktion läuft. Full-Stack-Web (React, Angular, Node.js), Cross-Platform-Apps mit Flutter und seit 2018 KI in Produkten. Unterwegs habe ich Teams vom Kickoff bis zum Launch geführt.\n\nWenn ich nicht code, steh ich hinter der Kamera. Foto und Video sind die andere Hälfte davon, wie ich die Welt sehe, und das meiste davon passiert unterwegs. Digital-Nomad-Leben, also prägt der Ort, an dem ich gerade lande, was ich mache.\n\nHeute führe ich arlou. Dort baue ich individuelle KI-Agenten für Unternehmen, die die Technologie wirklich nutzen wollen.",
+    "Ich baue seit 8 Jahren Software, die in Produktion läuft. Full-Stack-Web (React, Angular, Node.js), Cross-Platform-Apps mit Flutter und seit 2018 KI in Produkten. Teams von 6 bis 12 habe ich vom Kickoff bis zum Release geführt.\n\nIch übersetze, was Software und KI aktuell können, in Systeme, die im Einsatz bleiben. Eine Patienten-App, die dem behandelnden Arzt einen automatischen Bericht schickt. Ein Chatbot über eine interne Wissensbasis. Interne Werkzeuge für Unternehmen außerhalb der Softwarebranche.\n\nIch führe arlou. Ich kläre, was sich zu bauen lohnt, bringe es vom Entwurf in die Produktion und halte es am Laufen. Im Gespräch und im Code sitzt dieselbe Person. Mail an rouven@luehrs.dev oder direkt über arlou.",
+  metaTitle: "Rouven Lührs | Technischer Gründer",
+  metaDescription:
+    "Technischer Gründer mit 8 Jahren Produktionssoftware. Ich führe arlou: klären, was sich zu bauen lohnt, bauen und am Laufen halten.",
   avatarUrl: "profilepic.png",
   personalWebsiteUrl: "https://luehrs.dev",
   contact: {
@@ -45,18 +48,17 @@ export const RESUME_DATA_DE: ResumeData = {
     {
       company: "arlou",
       link: "https://arlou.dev",
-      badges: ["Freelance", "KI-Agenten", "Gründer"],
-      title: "Freelance-Entwickler & KI-Berater",
+      badges: ["KI-Agenten", "Studio"],
+      title: "Gründer",
       start: "2025",
       end: "heute",
       description:
-        "Ein-Personen-Studio für KI-Agenten. Ich konzipiere, baue, shippe und betreue individuelle KI-Agenten für Unternehmen.",
+        "Ich führe arlou, ein Ein-Personen-Studio. Ich kläre, was sich zu bauen lohnt, bringe es vom Entwurf in die Produktion und halte es am Laufen. Individuelle KI-Agenten und die Software drumherum.",
       highlights: [
-        "Arbeite weiter mit Amgen am Onkobutler, einer Begleit-App für Krebspatienten. Ursprünglich in meiner Zeit bei bytabo gebaut, heute freiberuflich betreut.",
-        "Mensorai: Chrome-Extension für aktives Lernen mit YouTube. Research-Agent, Video-Chat, RAG über eine gespeicherte Library, Zusammenfassungen und Quizze.",
-        "ClaryAI: KI-App für Beziehungstipps, live im App Store.",
+        "Onkobutler (Amgen): die Begleit-App für Krebspatienten, die ich bei bytabo geleitet habe. Therapie-Tracking, Vitalwerte-Tagebuch, automatische PDF-Berichte an behandelnde Ärzte. Ich betreue sie weiter.",
+        "Mensorai: Chrome-Extension für aktives Lernen mit YouTube. Research-Agent, Chat zum Video, Suche über eine gespeicherte Library, Zusammenfassungen und Quizze.",
+        "ClaryAI: App für Beziehungstipps, live im App Store.",
         "Pharma Trainer: Flutter-Lern-App für Medizinstudenten im Fach Pharmazie.",
-        "Stack: TypeScript, Node.js, React, Flutter, Python.",
       ],
     },
     {
@@ -67,16 +69,16 @@ export const RESUME_DATA_DE: ResumeData = {
       start: "2019",
       end: "2025",
       description:
-        "Technische Verantwortung für Kundenprojekte in Mobile (Flutter) und Web (React, Angular, Node.js). Als technischer Projektmanager Teams von 6 bis 12 Leuten geführt.",
+        "Technische Leitung für Kundensysteme in Mobile (Flutter) und Web (React, Angular, Node.js). Als technischer Projektmanager Teams von 6 bis 12 geführt, vom Kickoff bis zum Release.",
       highlights: [
-        "Onkobutler (Amgen, 2019–2025): Begleit-App für Krebspatienten. Therapie-Tracking, Vitalwerte-Tagebuch, automatische PDF-Berichte an behandelnde Ärzte. Flutter, Node.js, Firebase, MongoDB. 10er-Team. Läuft weiter, inzwischen freiberuflich.",
-        "Dabeipackzettel (Dr. Pfleger, 2019–2022): Digitalisierung von Beipackzetteln. 2,5 Jahre lang ein 12-köpfiges Team geführt.",
+        "Onkobutler (Amgen, 2019–2025): Begleit-App für Krebspatienten. Therapie-Tracking, Vitalwerte-Tagebuch, automatische PDF-Berichte an behandelnde Ärzte. Flutter, Node.js, Firebase, MongoDB. 10er-Team. Läuft weiter. Ich betreue sie.",
+        "Dabeipackzettel (Dr. Pfleger, 2019–2022): Beipackzettel, digitalisiert. 2,5 Jahre lang ein 12-köpfiges Team geführt.",
         "Conia (2022–2025): Kommunikationsplattform für Mitarbeiter in mittelständischen Unternehmen. Flutter, Django, Wagtail, Firebase. 6er-Team.",
         "LEGO Brick Flash App (2019): saisonale Kampagnen-App für LEGO-Aktionen und Coupons. Flutter, Firebase. 10er-Team.",
         "Fitness-Ernährungs-App (2020–2022): algorithmische Essensempfehlungen für den Sport. Flutter, Node.js, MongoDB. 10er-Team.",
-        "Chatbot „Paul“ (2019): KI-Chatbot mit Suche über eine interne Wissensdatenbank für einen Healthcare-Kunden. IBM Watson, Node.js, AWS. 10er-Team. Meine erste KI-Arbeit in Produktion.",
+        "Chatbot „Paul“ (2019): KI-Chatbot über eine interne Wissensbasis für einen Healthcare-Kunden. IBM Watson, Node.js, AWS. 10er-Team. Das erste KI-System, das ich in Produktion gebracht habe.",
         "Bosch (2018): Tablet-first Shortcut-Konfigurator mit Admin-Panel. Angular, Node.js, MongoDB, Electron. 8er-Team.",
-        "Belsana (2019): Wissensmanagement-Tool für die Produktdatensuche. Angular, Node.js, MongoDB, ElasticSearch, Docker. 7er-Team.",
+        "Belsana (2019): Wissensmanagement, damit das Team Produktdaten durchsuchen kann. Angular, Node.js, MongoDB, ElasticSearch, Docker. 7er-Team.",
         "Brose (2019): Dashboard zur Visualisierung von Standortdaten. Angular, Node.js, MongoDB. 6er-Team.",
       ],
     },
@@ -125,7 +127,7 @@ export const RESUME_DATA_DE: ResumeData = {
     {
       title: "arlou",
       techStack: [
-        "Firma",
+        "Studio",
         "KI-Agenten",
         "Claude",
         "Node.js",
@@ -133,7 +135,7 @@ export const RESUME_DATA_DE: ResumeData = {
         "TypeScript",
       ],
       description:
-        "Ein-Personen-Studio, das individuelle KI-Agenten für Unternehmen baut und betreut.",
+        "Das Studio. Ich kläre, was sich zu bauen lohnt, baue es und halte es am Laufen. Inklusive individueller KI-Agenten.",
       link: {
         label: "arlou.dev",
         href: "https://arlou.dev",
@@ -143,7 +145,7 @@ export const RESUME_DATA_DE: ResumeData = {
       title: "Mensorai",
       techStack: ["Produkt", "Chrome Extension", "RAG", "Claude", "TypeScript"],
       description:
-        "Chrome-Extension für aktives Lernen mit YouTube. Research-Agent, Video-Chat, RAG über eine gespeicherte Library, Zusammenfassungen und Quizze.",
+        "YouTube als aktives Lernen. Research-Agent, Chat zum Video, Suche über eine gespeicherte Library, Zusammenfassungen und Quizze.",
       link: {
         label: "mensorai.com",
         href: "https://mensorai.com",
@@ -160,7 +162,7 @@ export const RESUME_DATA_DE: ResumeData = {
         "MongoDB",
       ],
       description:
-        "Begleit-App für Krebspatienten von Amgen. Therapie-Tracking, Vitalwerte-Tagebuch, automatische PDF-Berichte an behandelnde Ärzte. Läuft seit 2019.",
+        "Begleit-App für Krebspatienten von Amgen. Therapie und Vitalwerte bleiben beim Patienten. Behandelnde Ärzte bekommen ein automatisches PDF. In Produktion seit 2019.",
       link: {
         label: "onkobutler",
         href: "https://onkobutler.de/",
@@ -170,13 +172,13 @@ export const RESUME_DATA_DE: ResumeData = {
       title: "Dabeipackzettel (Dr. Pfleger)",
       techStack: ["Team Lead", "App", "Flutter", "Node.js", "Azure"],
       description:
-        "Digitalisierung von Beipackzetteln. 2,5 Jahre lang ein 12-köpfiges Team geführt.",
+        "Beipackzettel, digitalisiert. 2,5 Jahre lang ein 12-köpfiges Team geführt.",
     },
     {
       title: "Conia",
       techStack: ["Team Lead", "App", "Flutter", "Django", "Firebase"],
       description:
-        "Kommunikationsplattform für Mitarbeiter in mittelständischen Unternehmen. Bei bytabo mit einem 6er-Team gebaut.",
+        "Mitarbeiterkommunikation für mittelständische Unternehmen. Bei bytabo mit einem 6er-Team ausgeliefert.",
       link: {
         label: "conia",
         href: "https://conia.app/",
@@ -184,8 +186,8 @@ export const RESUME_DATA_DE: ResumeData = {
     },
     {
       title: "ClaryAI",
-      techStack: ["Side Project", "App", "Flutter", "KI"],
-      description: "KI-App für Beziehungstipps, live im App Store.",
+      techStack: ["Produkt", "App", "Flutter", "KI"],
+      description: "App für Beziehungstipps, live im App Store.",
     },
   ],
 };
