@@ -7,6 +7,8 @@ export interface ResumeData {
   locationLink: string;
   about: string;
   summary: string;
+  metaTitle: string;
+  metaDescription: string;
   avatarUrl: string;
   personalWebsiteUrl: string;
   contact: {

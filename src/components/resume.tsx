@@ -9,6 +9,51 @@ import { Button } from "@/components/ui/button";
 import { ProjectCard } from "@/components/project-card";
 import type { ResumeData, ResumeLabels } from "@/data/types";
 
+function escapeRegExp(value: string) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function SummaryText({
+  text,
+  email,
+}: {
+  text: string;
+  email: string | null;
+}) {
+  const pattern = email
+    ? new RegExp(`(${escapeRegExp(email)}|arlou)`, "g")
+    : /(arlou)/g;
+  const parts = text.split(pattern);
+
+  return parts.map((part, index) => {
+    if (part === "arlou") {
+      return (
+        <a
+          key={index}
+          href="https://arlou.dev"
+          className="underline hover:no-underline"
+        >
+          arlou
+        </a>
+      );
+    }
+
+    if (email && part === email) {
+      return (
+        <a
+          key={index}
+          href={`mailto:${email}`}
+          className="underline hover:no-underline"
+        >
+          {email}
+        </a>
+      );
+    }
+
+    return part;
+  });
+}
+
 interface Props {
   data: ResumeData;
   labels: ResumeLabels;
@@ -48,7 +93,10 @@ export function Resume({ data, labels, langSwitch }: Props) {
                     size="icon"
                     asChild
                   >
-                    <a href={`mailto:${data.contact.email}`}>
+                    <a
+                      href={`mailto:${data.contact.email}`}
+                      aria-label={data.contact.email}
+                    >
                       <MailIcon className="size-4" />
                     </a>
                   </Button>
@@ -73,7 +121,7 @@ export function Resume({ data, labels, langSwitch }: Props) {
                     size="icon"
                     asChild
                   >
-                    <a href={social.url}>
+                    <a href={social.url} aria-label={social.name}>
                       <social.icon className="size-4" />
                     </a>
                   </Button>
@@ -115,19 +163,7 @@ export function Resume({ data, labels, langSwitch }: Props) {
                 key={i}
                 className="text-pretty font-mono text-sm text-muted-foreground"
               >
-                {paragraph.split(/(arlou)/).map((part, j) =>
-                  part === "arlou" ? (
-                    <a
-                      key={j}
-                      href="https://arlou.dev"
-                      className="underline hover:no-underline"
-                    >
-                      arlou
-                    </a>
-                  ) : (
-                    part
-                  ),
-                )}
+                <SummaryText text={paragraph} email={data.contact.email} />
               </p>
             ))}
           </Section>
