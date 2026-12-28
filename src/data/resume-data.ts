@@ -10,6 +10,7 @@ const leaflets = [
   "For 2.5 years, I managed the technical side of the project, delegated tasks and worked closely with Dr. Pfleger and our designers.",
   "The IFAP catalog contained around 700,000 product records. I parsed and cleaned up the data so people could read the leaflets offline.",
   "I designed the API for fast searches. When you tapped a result, the app expanded nested accordion sections, scrolled to the match and highlighted it.",
+  "We used an Azure CI/CD pipeline to run tests and automate release builds.",
   "I implemented several redesigns and worked on adding support for more languages.",
 ];
 
@@ -22,7 +23,7 @@ export const RESUME_DATA: ResumeData = {
   profile:
     "I’ve been building web and mobile apps for over eight years, mostly with React, Angular, Node.js and Flutter. I’ve led teams of up to 12 people. Back in 2019, I helped build an AI chatbot that went into production for a healthcare client.",
   summary:
-    "These days I work remotely and move from place to place. When I’m away from my laptop, I’m usually out with my camera, taking photos or filming whatever catches my eye.\n\nI also run arlou, where I build and maintain custom AI agents for businesses.",
+    "These days I work remotely and move from place to place. When I’m away from my laptop, I’m usually out with my camera, taking photos or filming whatever catches my eye.\n\nI run arlou, a one-person studio where I build AI agents with the teams who use them.",
   avatarUrl: "profilepic.png",
   personalWebsiteUrl: "https://luehrs.dev",
   contact: {
@@ -59,7 +60,7 @@ export const RESUME_DATA: ResumeData = {
       start: "Mar 2025",
       end: "present",
       description:
-        "I work on a Flutter app for a logistics company. I still maintain Amgen’s Onkobutler app, which I started working on at bytabo in 2019. In September 2025, I founded arlou to build and maintain custom AI agents for businesses.",
+        "I founded arlou in September 2025. As a Forward Deployed Engineer, I work with teams to see where AI can help day to day. Then I build it into the tools they already use. I also develop a Flutter app for a logistics company and still maintain Amgen’s Onkobutler app, which I helped build at bytabo.\nI built MensorAI to search my saved articles and videos, and I’m building Lumacite to track which brands AI recommends to buyers.",
       highlights: [
         logistics.join(" "),
         "I built ClaryAI, a Flutter app that offers AI-powered relationship advice. It’s available on the App Store.",
@@ -78,7 +79,7 @@ export const RESUME_DATA: ResumeData = {
       highlights: [
         "From 2019 to 2025, I worked on Onkobutler for Amgen as part of a team of ten at bytabo. We used Flutter, Node.js, Firebase and MongoDB. I now maintain the app as a freelancer.",
         `Dabeipackzettel (Dr. Pfleger, 2019–2022) – ${leaflets.join(" ")}`,
-        "From 2022 to 2025, I led a team of six building Conia, an internal communications platform for midsize companies. We used Flutter, Django, Wagtail and Firebase.",
+        "From 2022 to 2025, I led the six-person team behind Conia. We built a multi-tenant platform for internal communications with Flutter, Django, Wagtail and Firebase and deployed the backend on Azure.",
         "In 2019, our team of ten built the LEGO Brick Flash App for seasonal promotions and coupons using Flutter and Firebase.",
         "From 2020 to 2022, I worked on a sports nutrition app that used an algorithm to recommend meals. Our team of ten used Flutter, Node.js and MongoDB.",
         "In 2019, our team of seven built a tool for Belsana to organize and search product data. We used Angular, Node.js, MongoDB, Elasticsearch and Docker.",
@@ -93,7 +94,7 @@ export const RESUME_DATA: ResumeData = {
       start: "Sep 2018",
       end: "Sep 2019",
       description:
-        "I worked on web and mobile apps as a trainee. For Bosch, our team of eight built an admin panel and a tablet app for configuring shortcuts. We used Angular, Node.js, MongoDB and Electron.",
+        "I worked on web and mobile apps. Our team of eight built a tablet shortcut editor and admin panel for Bosch using Angular, Node.js, MongoDB and Electron.",
     },
     {
       company: "fewclicks",
@@ -138,7 +139,7 @@ export const RESUME_DATA: ResumeData = {
         "TypeScript",
       ],
       description:
-        "I run arlou on my own. I design, build, deploy and maintain custom AI agents for businesses.",
+        "I work directly with the people who use the software every day. We walk through how they work, and if an AI agent would help, I build and maintain it.",
       link: {
         label: "arlou.dev",
         href: "https://arlou.dev",
@@ -190,10 +191,11 @@ export const RESUME_DATA: ResumeData = {
         "Flutter",
         "Django",
         "Wagtail",
+        "Azure",
         "Firebase",
       ],
       description:
-        "I led a team of six that built an internal communications platform for midsize companies.",
+        "I led the team of six that built Conia, an internal communications platform for midsize companies. We deployed our multi-tenant Django backend on Azure. It controlled which features each company saw in the app, including surveys, orders and HR documents.",
       link: {
         label: "conia",
         href: "https://conia.app/",
@@ -201,23 +203,19 @@ export const RESUME_DATA: ResumeData = {
     },
     {
       title: "MensorAI",
+      link: { label: "mensorai.com", href: "https://mensorai.com" },
       kind: "personal",
-      techStack: [
-        "Side Project",
-        "Chrome Extension",
-        "RAG",
-        "Claude",
-        "TypeScript",
-      ],
+      techStack: ["Side Project", "AI Research", "RAG", "Claude", "TypeScript"],
       description:
-        "I built MensorAI as an AI research workspace in Chrome. The extension lets me ask questions about saved YouTube videos, get summaries and generate quizzes.",
+        "MensorAI answers questions about saved articles, videos and notes. Each answer links to the exact passage or timestamp so I can check it for myself.",
     },
     {
       title: "Lumacite",
+      link: { label: "lumacite.com", href: "https://lumacite.com" },
       kind: "personal",
       techStack: ["Side Project", "AI Search"],
       description:
-        "I use Lumacite to track which websites AI search engines mention and cite.",
+        "Lumacite shows which brands AI recommends in response to buyers’ questions, when it suggests a competitor instead and which sources it cites.",
     },
     {
       title: "ClaryAI",

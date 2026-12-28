@@ -104,7 +104,7 @@ def render(data, language):
         line(role["title"], 10.5, "Bold", MUTED)
         y -= 17
         paragraph(role["description"])
-        y -= 16
+        y -= 12
 
     heading("Technologien" if de else "Technical skills")
     paragraph(", ".join(data["skills"]))
@@ -136,7 +136,11 @@ def render(data, language):
     heading("Eigene Projekte" if de else "Personal projects")
     for project in data["projects"]:
         if project.get("kind") == "personal":
-            line(project["title"], 11.5, "Bold", INK)
+            end = line(project["title"], 11.5, "Bold", INK)
+            if link := project.get("link"):
+                x = end + 12
+                end = line(link["label"], 10, color=ACCENT, x=x)
+                pdf.linkURL(link["href"], (x, y - 3, end, y + 10), thickness=0)
             y -= 17
             paragraph(project["description"])
             y -= 9

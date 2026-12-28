@@ -27,6 +27,25 @@ interface Props {
 }
 
 export function Resume({ data, labels, langSwitch }: Props) {
+  function linkProjects(text: string) {
+    return text.split(/\b(arlou|MensorAI|Lumacite)\b/).map((part, index) => {
+      const link = data.projects.find(
+        (project) => project.title === part,
+      )?.link;
+      return link ? (
+        <a
+          key={index}
+          href={link.href}
+          className="underline hover:no-underline"
+        >
+          {part}
+        </a>
+      ) : (
+        part
+      );
+    });
+  }
+
   return (
     <>
       <main className="container relative mx-auto scroll-my-12 overflow-auto p-4 md:p-16 print:p-12">
@@ -133,19 +152,7 @@ export function Resume({ data, labels, langSwitch }: Props) {
                   key={i}
                   className="text-pretty font-mono text-sm text-muted-foreground"
                 >
-                  {paragraph.split(/(arlou)/).map((part, j) =>
-                    part === "arlou" ? (
-                      <a
-                        key={j}
-                        href="https://arlou.dev"
-                        className="underline hover:no-underline"
-                      >
-                        arlou
-                      </a>
-                    ) : (
-                      part
-                    ),
-                  )}
+                  {linkProjects(paragraph)}
                 </p>
               ),
             )}
@@ -188,7 +195,9 @@ export function Resume({ data, labels, langSwitch }: Props) {
                     </h4>
                   </CardHeader>
                   <CardContent className="mb-6 mt-2 text-xs">
-                    <p>{work.description}</p>
+                    <p className="whitespace-pre-line">
+                      {linkProjects(work.description)}
+                    </p>
                     {work.highlights ? (
                       <ul className="ml-4 mt-4 list-disc space-y-1 text-muted-foreground">
                         {work.highlights.map((highlight) => (
