@@ -1,16 +1,16 @@
 import type { ResumeData } from "./types";
 
 const logistics = [
-  "Built a Flutter app for employees of a logistics company and integrated it with an existing backend developed by another team.",
-  "Implemented shift schedules and time tracking so employees can log driver and passenger time separately and correct entries.",
-  "Added run reports, employee orders, contacts and mileage tracking.",
+  "I built the employee app in Flutter and connected it to an existing backend developed by another team.",
+  "Employees can check their schedules and log time spent driving separately from time spent as a passenger. They can also correct entries later.",
+  "I also added run reports, employee orders, contacts and mileage tracking.",
 ];
 
 const leaflets = [
-  "Led technical delivery for 2.5 years, delegated tasks and coordinated work with the client and design team.",
-  "Parsed and refined complex data from the IFAP database and made leaflets available offline. The source catalog contained approximately 700,000 product records.",
-  "Designed an API for fast search. Selecting a result opened nested accordion sections, scrolled to the match and highlighted it in context.",
-  "Implemented several redesigns and worked on multilingual support.",
+  "For 2.5 years, I managed the technical side of the project, delegated tasks and worked closely with Dr. Pfleger and our designers.",
+  "The IFAP catalog contained around 700,000 product records. I parsed and cleaned up the data so people could read the leaflets offline.",
+  "I designed the API for fast searches. When you tapped a result, the app expanded nested accordion sections, scrolled to the match and highlighted it.",
+  "I implemented several redesigns and worked on adding support for more languages.",
 ];
 
 export const RESUME_DATA: ResumeData = {
@@ -20,9 +20,9 @@ export const RESUME_DATA: ResumeData = {
   pdf: "/Rouven-Luehrs-CV-EN.pdf",
   about: "Senior Full-Stack & Mobile Developer",
   profile:
-    "I have 8+ years of experience building web applications with React, Angular and Node.js and mobile apps with Flutter. I've led teams of 6 to 12 as a technical project manager and worked with AI in production since 2019.",
+    "I’ve been building web and mobile apps for over eight years, mostly with React, Angular, Node.js and Flutter. I’ve led teams of up to 12 people. Back in 2019, I helped build an AI chatbot that went into production for a healthcare client.",
   summary:
-    "When I'm not coding, I'm behind a camera. Photo and video are the other half of how I see the world, and most of it happens on the move. Digital nomad life, so wherever I land tends to shape what I make.\n\nThese days I run arlou, where I build custom AI agents for businesses that want to put the tech to real work.",
+    "These days I work remotely and move from place to place. When I’m away from my laptop, I’m usually out with my camera, taking photos or filming whatever catches my eye.\n\nI also run arlou, where I build and maintain custom AI agents for businesses.",
   avatarUrl: "profilepic.png",
   personalWebsiteUrl: "https://luehrs.dev",
   contact: {
@@ -46,7 +46,7 @@ export const RESUME_DATA: ResumeData = {
   education: [
     {
       school: "State Vocational School Center Bamberg",
-      degree: "State-certified technical assistant for computer science",
+      degree: "State-certified technical assistant in computer science",
       start: "2016",
       end: "2018",
     },
@@ -59,11 +59,11 @@ export const RESUME_DATA: ResumeData = {
       start: "Mar 2025",
       end: "present",
       description:
-        "I build mobile apps for logistics and healthcare clients. I continue to maintain Onkobutler for Amgen, an app I helped build at bytabo. In September 2025 I founded arlou, where I design, deploy and maintain custom AI agents for businesses.",
+        "I work on a Flutter app for a logistics company. I still maintain Amgen’s Onkobutler app, which I started working on at bytabo in 2019. In September 2025, I founded arlou to build and maintain custom AI agents for businesses.",
       highlights: [
         logistics.join(" "),
-        "ClaryAI: Flutter app for AI-assisted relationship advice, available on the App Store.",
-        "Pharma Trainer: Flutter learning app for medical students studying pharmaceutics.",
+        "I built ClaryAI, a Flutter app that offers AI-powered relationship advice. It’s available on the App Store.",
+        "I worked on Pharma Trainer, a Flutter app that helps medical students study pharmaceutics.",
       ],
     },
     {
@@ -74,15 +74,15 @@ export const RESUME_DATA: ResumeData = {
       start: "Sep 2019",
       end: "Feb 2025",
       description:
-        "I led a 12-person team building Dabeipackzettel, a medication leaflet app for Dr. Pfleger. It reached approximately 250,000 downloads across Android and iOS combined. In 2019 our team of ten built Paul, a chatbot that searched a healthcare client’s internal knowledge base using IBM Watson, Node.js and AWS.",
+        "I led the 12-person team that built Dabeipackzettel, a medication leaflet app for Dr. Pfleger. The app reached about 250,000 downloads across Android and iOS combined. In 2019, I was part of the team of ten that built Paul, a chatbot for searching an internal knowledge base. We used IBM Watson, Node.js and AWS.",
       highlights: [
-        "Onkobutler (Amgen, 2019–2025): cancer patient companion app. Therapy tracking, vitals journal, automated PDF reports sent to doctors. Flutter, Node.js, Firebase, MongoDB. Team of 10. Still ongoing, now freelance.",
+        "From 2019 to 2025, I worked on Onkobutler for Amgen as part of a team of ten at bytabo. We used Flutter, Node.js, Firebase and MongoDB. I now maintain the app as a freelancer.",
         `Dabeipackzettel (Dr. Pfleger, 2019–2022) – ${leaflets.join(" ")}`,
-        "Conia (2022–2025): employee communication platform for mid-sized companies. Flutter, Django, Wagtail, Firebase. Team of 6.",
-        "LEGO Brick Flash App (2019): seasonal campaign app for LEGO promotions and coupons. Flutter, Firebase. Team of 10.",
-        "Fitness nutrition app (2020–2022): algorithmic meal recommendations for sport. Flutter, Node.js, MongoDB. Team of 10.",
-        "Belsana (2019): knowledge management tool for product data search. Angular, Node.js, MongoDB, ElasticSearch, Docker. Team of 7.",
-        "Brose (2019): location data visualization dashboard. Angular, Node.js, MongoDB. Team of 6.",
+        "From 2022 to 2025, I led a team of six building Conia, an internal communications platform for midsize companies. We used Flutter, Django, Wagtail and Firebase.",
+        "In 2019, our team of ten built the LEGO Brick Flash App for seasonal promotions and coupons using Flutter and Firebase.",
+        "From 2020 to 2022, I worked on a sports nutrition app that used an algorithm to recommend meals. Our team of ten used Flutter, Node.js and MongoDB.",
+        "In 2019, our team of seven built a tool for Belsana to organize and search product data. We used Angular, Node.js, MongoDB, Elasticsearch and Docker.",
+        "In 2019, I worked on a dashboard for Brose that visualized location data. Our team of six used Angular, Node.js and MongoDB.",
       ],
     },
     {
@@ -93,7 +93,7 @@ export const RESUME_DATA: ResumeData = {
       start: "Sep 2018",
       end: "Sep 2019",
       description:
-        "I worked on web and mobile projects. In a team of eight, I built a tablet shortcut configurator and admin panel for Bosch using Angular, Node.js, MongoDB and Electron.",
+        "I worked on web and mobile apps as a trainee. For Bosch, our team of eight built an admin panel and a tablet app for configuring shortcuts. We used Angular, Node.js, MongoDB and Electron.",
     },
     {
       company: "fewclicks",
@@ -102,7 +102,7 @@ export const RESUME_DATA: ResumeData = {
       start: "2017",
       end: "2017",
       description:
-        "During vocational training, I built a Laravel backend for an online shop and hand-coded HTML email templates.",
+        "During my vocational training, I built a Laravel backend for an online store and coded HTML email templates by hand.",
     },
   ],
   skills: [
@@ -138,7 +138,7 @@ export const RESUME_DATA: ResumeData = {
         "TypeScript",
       ],
       description:
-        "One-person studio building and maintaining custom AI agents for businesses.",
+        "I run arlou on my own. I design, build, deploy and maintain custom AI agents for businesses.",
       link: {
         label: "arlou.dev",
         href: "https://arlou.dev",
@@ -148,7 +148,7 @@ export const RESUME_DATA: ResumeData = {
       title: "Logistics employee app",
       techStack: ["Flutter", "Dart"],
       description:
-        "Shift schedules, time tracking, run reports, employee orders, contacts and mileage tracking in one app.",
+        "Employees can check their shifts, log time and mileage, fill out run reports, place orders and look up contacts.",
       kind: "client",
       details: logistics,
     },
@@ -156,7 +156,7 @@ export const RESUME_DATA: ResumeData = {
       title: "Dabeipackzettel (Dr. Pfleger)",
       techStack: ["Team Lead", "App", "Flutter", "Node.js", "Azure"],
       description:
-        "Digital medication leaflets with offline access. The app was later discontinued.",
+        "You could search medication leaflets and read them offline. The app was later discontinued.",
       kind: "client",
       period: "2019 - 2022",
       details: leaflets,
@@ -174,7 +174,7 @@ export const RESUME_DATA: ResumeData = {
         "MongoDB",
       ],
       description:
-        "Our team of ten built a companion app for cancer patients. Patients track therapy and vital signs, and the app automatically sends PDF reports to their doctors.",
+        "Our team of ten built Onkobutler so people with cancer can track their treatment and vital signs. The app automatically sends PDF reports to their doctors.",
       link: {
         label: "onkobutler",
         href: "https://onkobutler.de/",
@@ -193,7 +193,7 @@ export const RESUME_DATA: ResumeData = {
         "Firebase",
       ],
       description:
-        "Led a team of six building an internal communications app for mid-sized companies.",
+        "I led a team of six that built an internal communications platform for midsize companies.",
       link: {
         label: "conia",
         href: "https://conia.app/",
@@ -210,21 +210,21 @@ export const RESUME_DATA: ResumeData = {
         "TypeScript",
       ],
       description:
-        "Chrome extension that turns a saved video library into an AI research workspace. It answers questions about YouTube videos and generates summaries and quizzes.",
+        "I built MensorAI as an AI research workspace in Chrome. The extension lets me ask questions about saved YouTube videos, get summaries and generate quizzes.",
     },
     {
       title: "Lumacite",
       kind: "personal",
       techStack: ["Side Project", "AI Search"],
       description:
-        "Tracks website visibility and source citations in AI search results.",
+        "I use Lumacite to track which websites AI search engines mention and cite.",
     },
     {
       title: "ClaryAI",
       kind: "personal",
       techStack: ["Side Project", "App", "Flutter", "AI"],
       description:
-        "Flutter app for AI-assisted relationship advice, available on the App Store.",
+        "I built this Flutter app for AI-powered relationship advice. It’s available on the App Store.",
     },
   ],
 };

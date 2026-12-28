@@ -1,28 +1,28 @@
 import type { ResumeData } from "./types";
 
 const logistics = [
-  "Flutter-App für die Beschäftigten eines Logistikunternehmens entwickelt und an das bestehende Backend eines anderen Teams angebunden.",
-  "Dienstplan und Zeiterfassung umgesetzt. Beschäftigte können Zeiten am Steuer und als Beifahrer getrennt erfassen und nachträglich korrigieren.",
-  "Fahrtberichte, Mitarbeiterbestellungen, Kontakte und Kilometererfassung ergänzt.",
+  "Ich habe die Mitarbeiter-App mit Flutter entwickelt und an das bestehende Backend eines anderen Teams angebunden.",
+  "Die Mitarbeitenden können ihren Dienstplan einsehen, Zeiten am Steuer und als Beifahrer getrennt erfassen und Einträge später korrigieren.",
+  "Dazu kamen Fahrtberichte, Mitarbeiterbestellungen, Kontakte und Kilometererfassung.",
 ];
 
 const leaflets = [
-  "2,5 Jahre lang die technische Umsetzung geleitet, Aufgaben verteilt und die Arbeit mit dem Kunden und dem Designteam abgestimmt.",
-  "IFAP-Daten eingelesen, aufbereitet und Beipackzettel offline verfügbar gemacht. Der Quellkatalog umfasste rund 700.000 Produktdatensätze.",
-  "Eine API für die schnelle Suche entworfen. Die App klappte verschachtelte Abschnitte auf, scrollte zum Treffer und hob ihn im Text hervor.",
-  "Mehrere Redesigns umgesetzt und die Unterstützung weiterer Sprachen vorbereitet.",
+  "Ich habe das Projekt 2,5 Jahre lang technisch geleitet, Aufgaben im Team verteilt und mich eng mit Dr. Pfleger und dem Designteam abgestimmt.",
+  "Der IFAP-Katalog umfasste rund 700.000 Produktdatensätze. Ich habe die Daten eingelesen und so aufbereitet, dass die Beipackzettel auch offline verfügbar waren.",
+  "Für die schnelle Suche habe ich eine API entworfen. Die App klappte verschachtelte Abschnitte auf, scrollte zum Treffer und markierte ihn.",
+  "Ich habe mehrere Redesigns umgesetzt und die Mehrsprachigkeit vorbereitet.",
 ];
 
 export const RESUME_DATA_DE: ResumeData = {
   name: "Rouven Lührs",
   initials: "RL",
-  location: "100 % remote weltweit",
+  location: "Weltweit, 100 % remote",
   pdf: "/Rouven-Luehrs-Lebenslauf-DE.pdf",
   about: "Senior Full-Stack- und Mobile-Entwickler",
   profile:
-    "Seit über 8 Jahren entwickle ich Webanwendungen mit React, Angular und Node.js sowie mobile Apps mit Flutter. Als technischer Projektleiter habe ich Teams mit 6 bis 12 Personen geführt. Seit 2019 setze ich KI in produktiven Anwendungen ein.",
+    "Ich entwickle seit über acht Jahren Webanwendungen und mobile Apps, vor allem mit React, Angular, Node.js und Flutter. Ich habe Teams mit bis zu 12 Personen geleitet. 2019 haben wir für einen Kunden im Gesundheitswesen einen KI-Chatbot in Betrieb genommen.",
   summary:
-    "Wenn ich nicht code, steh ich hinter der Kamera. Foto und Video sind die andere Hälfte davon, wie ich die Welt sehe, und das meiste davon passiert unterwegs. Digital-Nomad-Leben, also prägt der Ort, an dem ich gerade lande, was ich mache.\n\nHeute führe ich arlou. Dort baue ich individuelle KI-Agenten für Unternehmen, die die Technologie wirklich nutzen wollen.",
+    "Ich bin viel unterwegs und arbeite von dort aus, wo ich gerade bin. Wenn ich nicht am Rechner sitze, ziehe ich meistens mit der Kamera los und fotografiere oder filme, was mir auffällt.\n\nAußerdem betreibe ich arlou. Dort entwickle und betreue ich KI-Agenten für Unternehmen.",
   avatarUrl: "profilepic.png",
   personalWebsiteUrl: "https://luehrs.dev",
   contact: {
@@ -59,11 +59,11 @@ export const RESUME_DATA_DE: ResumeData = {
       start: "März 2025",
       end: "heute",
       description:
-        "Ich entwickle Apps für die Logistik und das Gesundheitswesen. Für Amgen betreue ich Onkobutler auch nach meiner Zeit bei bytabo. Im September 2025 habe ich arlou gegründet. Dort entwickle und betreue ich individuelle KI-Agenten für Unternehmen.",
+        "Ich entwickle eine Flutter-App für ein Logistikunternehmen. An Onkobutler für Amgen arbeite ich seit 2019. Angefangen habe ich bei bytabo, heute betreue ich die App freiberuflich. Im September 2025 habe ich arlou gegründet. Dort entwickle und betreue ich KI-Agenten für Unternehmen.",
       highlights: [
         logistics.join(" "),
-        "ClaryAI: Flutter-App für KI-gestützte Beziehungstipps, erhältlich im App Store.",
-        "Pharma Trainer: Flutter-Lern-App für Medizinstudenten im Fach Pharmazie.",
+        "Ich habe ClaryAI entwickelt, eine Flutter-App für KI-gestützte Beziehungstipps. Sie ist im App Store erhältlich.",
+        "Ich habe an Pharma Trainer mitgearbeitet, einer Flutter-App, mit der Medizinstudierende Pharmazie lernen können.",
       ],
     },
     {
@@ -74,35 +74,35 @@ export const RESUME_DATA_DE: ResumeData = {
       start: "Sept. 2019",
       end: "Feb. 2025",
       description:
-        "Ich leitete das 12-köpfige Team, das für Dr. Pfleger die App Dabeipackzettel entwickelte. Die App erreichte insgesamt rund 250.000 Downloads auf Android und iOS. 2019 entwickelte ich im zehnköpfigen Team den Chatbot „Paul“ mit IBM Watson, Node.js und AWS. Er durchsuchte die interne Wissensdatenbank eines Kunden im Gesundheitswesen.",
+        "Ich habe das 12-köpfige Team geleitet, das Dabeipackzettel für Dr. Pfleger entwickelt hat. Die App erreichte insgesamt rund 250.000 Downloads auf Android und iOS. 2019 habe ich in einem zehnköpfigen Team am Chatbot „Paul“ mitgearbeitet. Er durchsuchte mit IBM Watson, Node.js und AWS eine interne Wissensdatenbank.",
       highlights: [
-        "Onkobutler (Amgen, 2019–2025): Begleit-App für Krebspatienten. Therapie-Tracking, Vitalwerte-Tagebuch, automatische PDF-Berichte an behandelnde Ärzte. Flutter, Node.js, Firebase, MongoDB. 10er-Team. Läuft weiter, inzwischen freiberuflich.",
+        "Von 2019 bis 2025 habe ich bei bytabo in einem zehnköpfigen Team an Onkobutler für Amgen gearbeitet. Wir haben Flutter, Node.js, Firebase und MongoDB eingesetzt. Seitdem betreue ich die App freiberuflich weiter.",
         `Dabeipackzettel (Dr. Pfleger, 2019–2022) – ${leaflets.join(" ")}`,
-        "Conia (2022–2025): Kommunikationsplattform für Mitarbeiter in mittelständischen Unternehmen. Flutter, Django, Wagtail, Firebase. 6er-Team.",
-        "LEGO Brick Flash App (2019): saisonale Kampagnen-App für LEGO-Aktionen und Coupons. Flutter, Firebase. 10er-Team.",
-        "Fitness-Ernährungs-App (2020–2022): algorithmische Essensempfehlungen für den Sport. Flutter, Node.js, MongoDB. 10er-Team.",
-        "Belsana (2019): Wissensmanagement-Tool für die Produktdatensuche. Angular, Node.js, MongoDB, ElasticSearch, Docker. 7er-Team.",
-        "Brose (2019): Dashboard zur Visualisierung von Standortdaten. Angular, Node.js, MongoDB. 6er-Team.",
+        "Von 2022 bis 2025 habe ich das sechsköpfige Team hinter Conia geleitet. Für die interne Kommunikationsplattform haben wir Flutter, Django, Wagtail und Firebase eingesetzt.",
+        "2019 habe ich in einem zehnköpfigen Team an der LEGO Brick Flash App mitgearbeitet. Für die saisonalen Aktionen und Gutscheine haben wir Flutter und Firebase genutzt.",
+        "Von 2020 bis 2022 habe ich in einem zehnköpfigen Team an einer App für Sporternährung mitgearbeitet. Ein Algorithmus hat passende Mahlzeiten vorgeschlagen. Wir haben Flutter, Node.js und MongoDB genutzt.",
+        "Für Belsana haben wir 2019 zu siebt ein Tool zur Verwaltung und Suche von Produktdaten entwickelt. Dafür haben wir Angular, Node.js, MongoDB, Elasticsearch und Docker eingesetzt.",
+        "Für Brose haben wir 2019 zu sechst ein Dashboard zur Visualisierung von Standortdaten entwickelt. Dafür haben wir Angular, Node.js und MongoDB genutzt.",
       ],
     },
     {
       company: "bytabo",
       link: "https://bytabo.de",
       badges: ["Trainee"],
-      title: "Trainee-Entwickler",
+      title: "Trainee in der Softwareentwicklung",
       start: "Sept. 2018",
       end: "Sept. 2019",
       description:
-        "Während des Traineeprogramms arbeitete ich an Web- und Mobile-Projekten. Für Bosch entwickelte ich im achtköpfigen Team einen Tablet-Konfigurator für Kurzbefehle mit Administrationsoberfläche in Angular, Node.js, MongoDB und Electron.",
+        "Als Trainee habe ich an Webanwendungen und mobilen Apps gearbeitet. Für Bosch hat unser achtköpfiges Team eine Tablet-App zum Einrichten von Kurzbefehlen und eine Verwaltungsoberfläche entwickelt. Wir haben Angular, Node.js, MongoDB und Electron genutzt.",
     },
     {
       company: "fewclicks",
       badges: ["Praktikum"],
-      title: "Entwicklungspraktikant",
+      title: "Praktikant in der Softwareentwicklung",
       start: "2017",
       end: "2017",
       description:
-        "Während meiner Ausbildung entwickelte ich ein Laravel-Backend für einen Onlineshop und erstellte HTML-Vorlagen für E-Mails.",
+        "Während meiner Ausbildung habe ich das Backend für einen Onlineshop mit Laravel entwickelt und E-Mail-Vorlagen von Hand in HTML geschrieben.",
     },
   ],
   skills: [
@@ -138,17 +138,17 @@ export const RESUME_DATA_DE: ResumeData = {
         "TypeScript",
       ],
       description:
-        "Ein-Personen-Studio, das individuelle KI-Agenten für Unternehmen baut und betreut.",
+        "Ich betreibe arlou allein. Für Unternehmen entwickle ich individuelle KI-Agenten, nehme sie in Betrieb und betreue sie anschließend.",
       link: {
         label: "arlou.dev",
         href: "https://arlou.dev",
       },
     },
     {
-      title: "Logistik-App für Beschäftigte",
+      title: "Mitarbeiter-App für die Logistik",
       techStack: ["Flutter", "Dart"],
       description:
-        "Dienstplan, Zeiterfassung, Fahrtberichte, Mitarbeiterbestellungen, Kontakte und Kilometererfassung in einer App.",
+        "Die Mitarbeitenden können Schichten einsehen, Zeiten und Kilometer erfassen, Fahrtberichte schreiben, Bestellungen aufgeben und Kontakte nachschlagen.",
       kind: "client",
       details: logistics,
     },
@@ -156,7 +156,7 @@ export const RESUME_DATA_DE: ResumeData = {
       title: "Dabeipackzettel (Dr. Pfleger)",
       techStack: ["Team Lead", "App", "Flutter", "Node.js", "Azure"],
       description:
-        "App für digitale Beipackzettel mit Offline-Zugriff. Die App wurde später eingestellt.",
+        "Mit der App konnte man Beipackzettel durchsuchen und offline lesen. Sie wurde später eingestellt.",
       kind: "client",
       period: "2019 - 2022",
       details: leaflets,
@@ -174,7 +174,7 @@ export const RESUME_DATA_DE: ResumeData = {
         "MongoDB",
       ],
       description:
-        "Unser zehnköpfiges Team entwickelte eine App, in der Krebspatienten Therapie und Vitalwerte erfassen. Die App sendet automatisch PDF-Berichte an ihre Ärzte.",
+        "Wir haben zu zehnt eine App entwickelt, mit der Krebspatienten Therapie und Vitalwerte erfassen. Die App sendet automatisch PDF-Berichte an ihre Ärzte.",
       link: {
         label: "onkobutler",
         href: "https://onkobutler.de/",
@@ -193,7 +193,7 @@ export const RESUME_DATA_DE: ResumeData = {
         "Firebase",
       ],
       description:
-        "Bei bytabo ein sechsköpfiges Team geleitet, das eine Plattform für die interne Kommunikation mittelständischer Unternehmen entwickelte.",
+        "Ich habe das sechsköpfige Team geleitet, das Conia für die interne Kommunikation im Mittelstand entwickelt hat.",
       link: {
         label: "conia",
         href: "https://conia.app/",
@@ -204,27 +204,27 @@ export const RESUME_DATA_DE: ResumeData = {
       kind: "personal",
       techStack: [
         "Privatprojekt",
-        "Chrome Extension",
+        "Chrome-Erweiterung",
         "RAG",
         "Claude",
         "TypeScript",
       ],
       description:
-        "Chrome-Erweiterung für KI-gestützte Recherche. Nutzer können Fragen zu YouTube-Videos und ihrer gespeicherten Bibliothek stellen, Inhalte zusammenfassen und Quizze erstellen.",
+        "Ich habe eine Chrome-Erweiterung für die Recherche mit KI entwickelt. Sie beantwortet Fragen zu gespeicherten YouTube-Videos und erstellt Zusammenfassungen und Quizze.",
     },
     {
       title: "Lumacite",
       kind: "personal",
       techStack: ["Privatprojekt", "KI-Suche"],
       description:
-        "Analysiert die Sichtbarkeit von Websites und Quellenangaben in KI-Suchergebnissen.",
+        "Mit Lumacite sehe ich, wie oft Websites in der KI-Suche auftauchen und welche Quellen in den Antworten zitiert werden.",
     },
     {
       title: "ClaryAI",
       kind: "personal",
-      techStack: ["Side Project", "App", "Flutter", "KI"],
+      techStack: ["Privatprojekt", "App", "Flutter", "KI"],
       description:
-        "Flutter-App für KI-gestützte Beziehungstipps, erhältlich im App Store.",
+        "Meine Flutter-App für KI-gestützte Beziehungstipps gibt es im App Store.",
     },
   ],
 };
