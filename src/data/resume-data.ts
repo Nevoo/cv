@@ -23,7 +23,7 @@ export const RESUME_DATA: ResumeData = {
   profile:
     "I’ve been building web and mobile apps for over eight years, mostly with React, Angular, Node.js and Flutter. I’ve led teams of up to 12 people. Back in 2019, I helped build an AI chatbot that went into production for a healthcare client.",
   summary:
-    "These days I work remotely and move from place to place. When I’m away from my laptop, I’m usually out with my camera, taking photos or filming whatever catches my eye.\n\nI run arlou, a one-person studio where I build AI agents with the teams who use them.",
+    "These days I work remotely and move from place to place. When I’m away from my laptop, I’m usually out with my camera, taking photos or filming whatever catches my eye.",
   avatarUrl: "profilepic.png",
   personalWebsiteUrl: "https://luehrs.dev",
   contact: {
@@ -55,12 +55,12 @@ export const RESUME_DATA: ResumeData = {
   work: [
     {
       company: "Independent",
-      badges: ["Flutter", "Full Stack", "AI Agents"],
+      badges: ["Flutter", "Full Stack", "Workflow Automation"],
       title: "Software Developer & AI Consultant",
       start: "Mar 2025",
       end: "present",
       description:
-        "I founded arlou in September 2025. As a Forward Deployed Engineer, I work with teams to see where AI can help day to day. Then I build it into the tools they already use. I also develop a Flutter app for a logistics company and still maintain Amgen’s Onkobutler app, which I helped build at bytabo.\nI built MensorAI to search my saved articles and videos, and I’m building Lumacite to track which brands AI recommends to buyers.",
+        "My first freelance project was with ONESTOPTRANSFORMATION. From March to around August 2025, I helped build the mobile and web apps for KI Navigator, a platform that helps employees develop their AI skills.\nI founded arlou in September 2025. As a Forward Deployed Engineer, I help companies use AI to automate routine tasks in the software their teams already work with. I also develop a Flutter app for a logistics company and still maintain Amgen’s Onkobutler app, which I helped build at bytabo.\nI built MensorAI to search my saved articles and videos, and I’m building Lumacite to track which brands AI recommends to buyers.",
       highlights: [
         logistics.join(" "),
         "I built ClaryAI, a Flutter app that offers AI-powered relationship advice. It’s available on the App Store.",
@@ -132,14 +132,14 @@ export const RESUME_DATA: ResumeData = {
       title: "arlou",
       techStack: [
         "Company",
-        "AI Agents",
+        "Workflow Automation",
         "Claude",
         "Node.js",
         "Python",
         "TypeScript",
       ],
       description:
-        "I work directly with the people who use the software every day. We walk through how they work, and if an AI agent would help, I build and maintain it.",
+        "I ask teams to walk me through a task they keep repeating, like copying details from emails into a report. Together we work out which steps AI can take over and where someone needs to check the result.",
       link: {
         label: "arlou.dev",
         href: "https://arlou.dev",

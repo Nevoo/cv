@@ -23,7 +23,7 @@ export const RESUME_DATA_DE: ResumeData = {
   profile:
     "Ich entwickle seit über acht Jahren Webanwendungen und mobile Apps, vor allem mit React, Angular, Node.js und Flutter. Ich habe Teams mit bis zu 12 Personen geleitet. 2019 haben wir für einen Kunden im Gesundheitswesen einen KI-Chatbot in Betrieb genommen.",
   summary:
-    "Ich bin viel unterwegs und arbeite von dort aus, wo ich gerade bin. Wenn ich nicht am Rechner sitze, ziehe ich meistens mit der Kamera los und fotografiere oder filme, was mir auffällt.\n\nIch betreibe arlou allein. Dort entwickle ich KI-Agenten gemeinsam mit den Teams, die sie später nutzen.",
+    "Ich bin viel unterwegs und arbeite von dort aus, wo ich gerade bin. Wenn ich nicht am Rechner sitze, ziehe ich meistens mit der Kamera los und fotografiere oder filme, was mir auffällt.",
   avatarUrl: "profilepic.png",
   personalWebsiteUrl: "https://luehrs.dev",
   contact: {
@@ -55,12 +55,12 @@ export const RESUME_DATA_DE: ResumeData = {
   work: [
     {
       company: "Selbstständig",
-      badges: ["Flutter", "Full Stack", "KI-Agenten"],
+      badges: ["Flutter", "Full Stack", "Prozessautomatisierung"],
       title: "Softwareentwickler und KI-Berater",
       start: "März 2025",
       end: "heute",
       description:
-        "Im September 2025 habe ich arlou gegründet. Als Forward Deployed Engineer kläre ich mit Teams, wo KI im Alltag hilft. Dann integriere ich sie in die Tools, die sie schon nutzen. Ich entwickle auch eine Flutter-App für die Logistik und betreue seit meiner Zeit bei bytabo Onkobutler für Amgen.\nIch habe MensorAI entwickelt, um gespeicherte Artikel und Videos zu durchsuchen. Jetzt baue ich Lumacite, um zu sehen, welche Marken KI bei Kaufanfragen empfiehlt.",
+        "Mein erstes Projekt als Freiberufler war für ONESTOPTRANSFORMATION. Von März bis etwa August 2025 habe ich an der mobilen App und der Web-App für KI Navigator mitgearbeitet. Die Plattform hilft Mitarbeitenden, ihre KI-Kenntnisse auszubauen.\nIm September 2025 habe ich arlou gegründet. Als Forward Deployed Engineer helfe ich Unternehmen, Routineaufgaben mit KI direkt in der Software zu automatisieren, die ihre Teams schon nutzen. Ich entwickle auch eine Flutter-App für die Logistik und betreue seit meiner Zeit bei bytabo Onkobutler für Amgen.\nIch habe MensorAI entwickelt, um gespeicherte Artikel und Videos zu durchsuchen. Jetzt baue ich Lumacite, um zu sehen, welche Marken KI bei Kaufanfragen empfiehlt.",
       highlights: [
         logistics.join(" "),
         "Ich habe ClaryAI entwickelt, eine Flutter-App für KI-gestützte Beziehungstipps. Sie ist im App Store erhältlich.",
@@ -132,14 +132,14 @@ export const RESUME_DATA_DE: ResumeData = {
       title: "arlou",
       techStack: [
         "Firma",
-        "KI-Agenten",
+        "Prozessautomatisierung",
         "Claude",
         "Node.js",
         "Python",
         "TypeScript",
       ],
       description:
-        "Ich arbeite direkt mit den Menschen, die die Software täglich nutzen. Gemeinsam gehen wir ihre Abläufe durch. Wenn ein KI-Agent dabei hilft, entwickle und betreue ich ihn.",
+        "Ich lasse mir von Teams zeigen, was sie immer wieder von Hand machen, etwa Daten aus E-Mails in einen Bericht übertragen. Gemeinsam schauen wir, welche Schritte KI übernehmen kann und wo jemand das Ergebnis prüfen muss.",
       link: {
         label: "arlou.dev",
         href: "https://arlou.dev",

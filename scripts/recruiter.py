@@ -31,7 +31,7 @@ def render(data, language):
     pdf.setAuthor(data["name"])
     pdf.setCreator(data["name"])
     pdf.setSubject("Lebenslauf" if de else "Curriculum vitae")
-    y = HEIGHT - 65
+    y = HEIGHT - 60
 
     def line(text, size, font="Vera", color=BODY, x=LEFT, right=""):
         pdf.setFont(font, size)
@@ -48,7 +48,7 @@ def render(data, language):
             raise ValueError(f"Line too wide: {text}")
         return end
 
-    def paragraph(text, bullet=False):
+    def paragraph(text, bullet=False, leading=15.25):
         nonlocal y
         x = LEFT
         if bullet:
@@ -56,7 +56,7 @@ def render(data, language):
             x += 14
         for row in simpleSplit(text, "Vera", 11, RIGHT - x):
             line(row, 11, x=x)
-            y -= 15.25
+            y -= leading
 
     def heading(text):
         nonlocal y
@@ -95,7 +95,7 @@ def render(data, language):
         pdf.linkURL(url, (x, y - 3, end, y + 10), thickness=0)
         x = end + 15
 
-    y -= 29
+    y -= 25
     paragraph(data["profile"])
     heading("Berufserfahrung" if de else "Experience")
     for role in data["work"]:
@@ -103,8 +103,10 @@ def render(data, language):
         y -= 16
         line(role["title"], 10.5, "Bold", MUTED)
         y -= 17
-        paragraph(role["description"])
-        y -= 12
+        for part in role["description"].splitlines():
+            paragraph(part, leading=14)
+            y -= 4
+        y -= 8
 
     heading("Technologien" if de else "Technical skills")
     paragraph(", ".join(data["skills"]))

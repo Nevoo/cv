@@ -28,22 +28,22 @@ interface Props {
 
 export function Resume({ data, labels, langSwitch }: Props) {
   function linkProjects(text: string) {
-    return text.split(/\b(arlou|MensorAI|Lumacite)\b/).map((part, index) => {
-      const link = data.projects.find(
-        (project) => project.title === part,
-      )?.link;
-      return link ? (
-        <a
-          key={index}
-          href={link.href}
-          className="underline hover:no-underline"
-        >
-          {part}
-        </a>
-      ) : (
-        part
-      );
-    });
+    return text
+      .split(/\b(KI Navigator|arlou|MensorAI|Lumacite)\b/)
+      .map((part, index) => {
+        const href =
+          part === "KI Navigator"
+            ? "https://www.onestoptransformation.com/ki-navigator-app"
+            : data.projects.find((project) => project.title === part)?.link
+                ?.href;
+        return href ? (
+          <a key={index} href={href} className="underline hover:no-underline">
+            {part}
+          </a>
+        ) : (
+          part
+        );
+      });
   }
 
   return (
@@ -195,9 +195,11 @@ export function Resume({ data, labels, langSwitch }: Props) {
                     </h4>
                   </CardHeader>
                   <CardContent className="mb-6 mt-2 text-xs">
-                    <p className="whitespace-pre-line">
-                      {linkProjects(work.description)}
-                    </p>
+                    {work.description.split("\n").map((paragraph) => (
+                      <p key={paragraph} className="mt-2 first:mt-0">
+                        {linkProjects(paragraph)}
+                      </p>
+                    ))}
                     {work.highlights ? (
                       <ul className="ml-4 mt-4 list-disc space-y-1 text-muted-foreground">
                         {work.highlights.map((highlight) => (
