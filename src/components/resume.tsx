@@ -4,10 +4,17 @@ import { Badge } from "@/components/ui/badge";
 import { CommandMenu } from "@/components/command-menu";
 import Link from "next/link";
 import { Section } from "@/components/ui/section";
-import { GlobeIcon, MailIcon, PhoneIcon } from "lucide-react";
+import { DownloadIcon, GlobeIcon, MailIcon, PhoneIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ProjectCard } from "@/components/project-card";
 import type { ResumeData, ResumeLabels } from "@/data/types";
+import { GitHubIcon, LinkedInIcon, YouTubeIcon } from "@/components/icons";
+
+const icons = {
+  GitHub: GitHubIcon,
+  LinkedIn: LinkedInIcon,
+  YouTube: YouTubeIcon,
+};
 
 interface Props {
   data: ResumeData;
@@ -22,25 +29,27 @@ interface Props {
 export function Resume({ data, labels, langSwitch }: Props) {
   return (
     <>
-      <main className="container relative mx-auto scroll-my-12 overflow-auto p-4 print:p-12 md:p-16">
+      <main className="container relative mx-auto scroll-my-12 overflow-auto p-4 md:p-16 print:p-12">
         <section className="mx-auto w-full max-w-2xl space-y-8 bg-white print:space-y-6">
-          <div className="flex items-center justify-between">
-            <div className="flex-1 space-y-1.5">
+          <div className="grid grid-cols-[1fr_auto] items-start gap-x-3 sm:items-center">
+            <div className="min-w-0 space-y-1.5">
               <h1 className="text-2xl font-bold">{data.name}</h1>
               <p className="max-w-md text-pretty font-mono text-sm text-muted-foreground">
                 {data.about}
               </p>
-              <p className="max-w-md items-center text-pretty font-mono text-xs text-muted-foreground">
-                <a
-                  className="inline-flex gap-x-1.5 align-baseline leading-none hover:underline"
-                  href={data.locationLink}
-                  target="_blank"
-                >
-                  <GlobeIcon className="size-3" />
-                  {data.location}
-                </a>
+              <p className="flex items-center gap-1.5 font-mono text-xs text-muted-foreground">
+                <GlobeIcon className="size-3 shrink-0" aria-hidden />
+                {data.location}
               </p>
-              <div className="flex gap-x-1 pt-1 font-mono text-sm text-muted-foreground print:hidden">
+            </div>
+            <div className="col-span-2 row-start-2 flex flex-wrap items-center gap-2 pt-3 sm:col-span-1 print:hidden">
+              <Button asChild size="sm" className="h-9 gap-2 px-3 text-sm">
+                <a href={data.pdf} download>
+                  <DownloadIcon className="size-4" aria-hidden />
+                  {labels.download}
+                </a>
+              </Button>
+              <div className="flex flex-wrap gap-1 font-mono text-sm text-muted-foreground">
                 {data.contact.email ? (
                   <Button
                     className="size-8"
@@ -48,7 +57,10 @@ export function Resume({ data, labels, langSwitch }: Props) {
                     size="icon"
                     asChild
                   >
-                    <a href={`mailto:${data.contact.email}`}>
+                    <a
+                      href={`mailto:${data.contact.email}`}
+                      aria-label={data.contact.email}
+                    >
                       <MailIcon className="size-4" />
                     </a>
                   </Button>
@@ -60,24 +72,30 @@ export function Resume({ data, labels, langSwitch }: Props) {
                     size="icon"
                     asChild
                   >
-                    <a href={`tel:${data.contact.tel}`}>
+                    <a
+                      href={`tel:${data.contact.tel}`}
+                      aria-label={data.contact.tel}
+                    >
                       <PhoneIcon className="size-4" />
                     </a>
                   </Button>
                 ) : null}
-                {data.contact.social.map((social) => (
-                  <Button
-                    key={social.name}
-                    className="size-8"
-                    variant="outline"
-                    size="icon"
-                    asChild
-                  >
-                    <a href={social.url}>
-                      <social.icon className="size-4" />
-                    </a>
-                  </Button>
-                ))}
+                {data.contact.social.map((social) => {
+                  const Icon = icons[social.name];
+                  return (
+                    <Button
+                      key={social.name}
+                      className="size-8"
+                      variant="outline"
+                      size="icon"
+                      asChild
+                    >
+                      <a href={social.url} aria-label={social.name}>
+                        <Icon className="size-4" />
+                      </a>
+                    </Button>
+                  );
+                })}
                 <Button
                   className="size-8 text-xs font-semibold"
                   variant="outline"
@@ -89,47 +107,48 @@ export function Resume({ data, labels, langSwitch }: Props) {
                   </Link>
                 </Button>
               </div>
-              <div className="hidden flex-col gap-x-1 font-mono text-sm text-muted-foreground print:flex">
-                {data.contact.email ? (
-                  <a href={`mailto:${data.contact.email}`}>
-                    <span className="underline">{data.contact.email}</span>
-                  </a>
-                ) : null}
-                {data.contact.tel ? (
-                  <a href={`tel:${data.contact.tel}`}>
-                    <span className="underline">{data.contact.tel}</span>
-                  </a>
-                ) : null}
-              </div>
             </div>
-
-            <Avatar className="size-28">
+            <div className="hidden flex-col gap-x-1 font-mono text-sm text-muted-foreground print:flex">
+              {data.contact.email ? (
+                <a href={`mailto:${data.contact.email}`}>
+                  <span className="underline">{data.contact.email}</span>
+                </a>
+              ) : null}
+              {data.contact.tel ? (
+                <a href={`tel:${data.contact.tel}`}>
+                  <span className="underline">{data.contact.tel}</span>
+                </a>
+              ) : null}
+            </div>
+            <Avatar className="col-start-2 row-start-1 size-16 sm:row-[1/3] sm:size-28">
               <AvatarImage alt={data.name} src={data.avatarUrl} />
               <AvatarFallback>{data.initials}</AvatarFallback>
             </Avatar>
           </div>
           <Section>
             <h2 className="text-xl font-bold">{labels.about}</h2>
-            {data.summary.split("\n\n").map((paragraph, i) => (
-              <p
-                key={i}
-                className="text-pretty font-mono text-sm text-muted-foreground"
-              >
-                {paragraph.split(/(arlou)/).map((part, j) =>
-                  part === "arlou" ? (
-                    <a
-                      key={j}
-                      href="https://arlou.dev"
-                      className="underline hover:no-underline"
-                    >
-                      arlou
-                    </a>
-                  ) : (
-                    part
-                  ),
-                )}
-              </p>
-            ))}
+            {[data.profile, ...data.summary.split("\n\n")].map(
+              (paragraph, i) => (
+                <p
+                  key={i}
+                  className="text-pretty font-mono text-sm text-muted-foreground"
+                >
+                  {paragraph.split(/(arlou)/).map((part, j) =>
+                    part === "arlou" ? (
+                      <a
+                        key={j}
+                        href="https://arlou.dev"
+                        className="underline hover:no-underline"
+                      >
+                        arlou
+                      </a>
+                    ) : (
+                      part
+                    ),
+                  )}
+                </p>
+              ),
+            )}
           </Section>
           <Section>
             <h2 className="text-xl font-bold">{labels.workExperience}</h2>
@@ -137,8 +156,8 @@ export function Resume({ data, labels, langSwitch }: Props) {
               return (
                 <Card key={`${work.company}-${work.title}`}>
                   <CardHeader>
-                    <div className="flex items-center justify-between gap-x-2 text-base">
-                      <h3 className="inline-flex items-center justify-center gap-x-1 font-semibold leading-none">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-base">
+                      <h3 className="inline-flex flex-wrap items-center gap-1 font-semibold leading-none">
                         {work.link ? (
                           <a className="hover:underline" href={work.link}>
                             {work.company}
@@ -147,7 +166,7 @@ export function Resume({ data, labels, langSwitch }: Props) {
                           work.company
                         )}
 
-                        <span className="inline-flex gap-x-1">
+                        <span className="inline-flex flex-wrap gap-1">
                           {work.badges.map((badge) => (
                             <Badge
                               variant="secondary"
@@ -188,7 +207,7 @@ export function Resume({ data, labels, langSwitch }: Props) {
               return (
                 <Card key={education.school}>
                   <CardHeader>
-                    <div className="flex items-center justify-between gap-x-2 text-base">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-base">
                       <h3 className="font-semibold leading-none">
                         {education.school}
                       </h3>
@@ -213,7 +232,7 @@ export function Resume({ data, labels, langSwitch }: Props) {
 
           <Section className="print-force-new-page scroll-mb-16">
             <h2 className="text-xl font-bold">{labels.projects}</h2>
-            <div className="-mx-3 grid grid-cols-1 gap-3 print:grid-cols-3 print:gap-2 md:grid-cols-2 lg:grid-cols-3">
+            <div className="-mx-3 grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3 print:grid-cols-3 print:gap-2">
               {data.projects.map((project) => {
                 return (
                   <ProjectCard
@@ -230,6 +249,8 @@ export function Resume({ data, labels, langSwitch }: Props) {
         </section>
 
         <CommandMenu
+          labels={labels.commands}
+          pdf={{ url: data.pdf, title: labels.download }}
           links={[
             {
               url: data.personalWebsiteUrl,
@@ -242,7 +263,7 @@ export function Resume({ data, labels, langSwitch }: Props) {
           ]}
         />
       </main>
-      <footer className="container relative mx-auto scroll-my-12 overflow-auto p-4 print:p-12 md:p-16">
+      <footer className="container relative mx-auto scroll-my-12 overflow-auto p-4 md:p-16 print:p-12">
         <section className="mx-auto w-full max-w-2xl space-y-8 bg-white print:space-y-6">
           <p className="max-w-md items-center text-pretty font-mono text-xs text-muted-foreground">
             <Link

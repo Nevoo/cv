@@ -8,8 +8,8 @@ Built with Next.js and shadcn/ui, deployed on Vercel.
 
 # Features
 
-- Setup only takes a few minutes [single config file](./src/data/resume-data.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/ui, TailwindCss
+- Localized résumé data in [English](./src/data/resume-data.ts) and [German](./src/data/resume-data.de.ts)
+- Built using Next.js, React, Typescript, Shadcn/ui, TailwindCss
 - Auto generated Layout
 - Responsive for different devices
 - Optimized for Next.js and Vercel
@@ -40,7 +40,24 @@ Built with Next.js and shadcn/ui, deployed on Vercel.
    yarn dev
    ```
 
-5. Open the [Config file](./src/data/resume-data.tsx) and make changes
+# Recruiter PDFs
+
+The header link and command menu download the [English CV](./public/Rouven-Luehrs-CV-EN.pdf)
+or [German Lebenslauf](./public/Rouven-Luehrs-Lebenslauf-DE.pdf). For a direct link,
+copy the header link address. Print in the menu prints the full website.
+
+The PDFs are static files. After editing the résumé data, regenerate them locally
+with Node.js 22.18+ and Python 3.12 in a virtual environment.
+
+```sh
+python3 -m pip install reportlab==4.4.9
+npm run pdf
+```
+
+The script uses the professional profile, contacts, work descriptions, skills,
+education and projects marked `client` or `personal`. Project `details` take
+precedence over the card description. Review both pages of each PDF and commit
+the updated files alongside the data. Serving the site requires no Python.
 
 # Run with Docker
 

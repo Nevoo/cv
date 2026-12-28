@@ -1,11 +1,10 @@
-import type { ComponentType, SVGProps } from "react";
-
 export interface ResumeData {
   name: string;
   initials: string;
   location: string;
-  locationLink: string;
+  pdf: string;
   about: string;
+  profile: string;
   summary: string;
   avatarUrl: string;
   personalWebsiteUrl: string;
@@ -13,9 +12,8 @@ export interface ResumeData {
     email: string | null;
     tel: string | null;
     social: {
-      name: string;
+      name: "GitHub" | "LinkedIn" | "YouTube";
       url: string;
-      icon: ComponentType<SVGProps<SVGSVGElement>>;
     }[];
   };
   education: {
@@ -38,6 +36,9 @@ export interface ResumeData {
   projects: {
     title: string;
     techStack: string[];
+    kind?: "personal" | "client";
+    period?: string;
+    details?: string[];
     description: string;
     link?: {
       label: string;
@@ -54,4 +55,12 @@ export interface ResumeLabels {
   projects: string;
   privacyPolicy: string;
   personalWebsite: string;
+  download: string;
+  commands?: {
+    menu: string;
+    search: string;
+    empty: string;
+    actions: string;
+    print: string;
+  };
 }
