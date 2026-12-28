@@ -48,21 +48,22 @@ def render(data, language):
             raise ValueError(f"Line too wide: {text}")
         return end
 
-    def paragraph(text, bullet=False, leading=15.25):
+    def paragraph(text, bullet=False):
         nonlocal y
         x = LEFT
         if bullet:
             line("•", 11, color=MUTED)
             x += 14
-        for row in simpleSplit(text, "Vera", 11, RIGHT - x):
-            line(row, 11, x=x)
+        size, leading = (10.5, 13.5) if pdf.getPageNumber() == 1 else (11, 15.25)
+        for row in simpleSplit(text, "Vera", size, RIGHT - x):
+            line(row, size, x=x)
             y -= leading
 
     def heading(text):
         nonlocal y
-        y -= 14
+        y -= 11
         line(text.upper(), 11, "Bold", ACCENT)
-        y -= 23
+        y -= 21
 
     def finish(number):
         nonlocal y
@@ -102,10 +103,10 @@ def render(data, language):
         line(role["company"], 12.5, "Bold", INK, right=dates(role))
         y -= 16
         line(role["title"], 10.5, "Bold", MUTED)
-        y -= 17
+        y -= 16
         for part in role["description"].splitlines():
-            paragraph(part, leading=14)
-            y -= 4
+            paragraph(part)
+            y -= 3
         y -= 8
 
     heading("Technologien" if de else "Technical skills")

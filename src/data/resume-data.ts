@@ -1,9 +1,9 @@
 import type { ResumeData } from "./types";
 
 const logistics = [
-  "I built the employee app in Flutter and connected it to an existing backend developed by another team.",
-  "Employees can check their schedules and log time spent driving separately from time spent as a passenger. They can also correct entries later.",
-  "I also added run reports, employee orders, contacts and mileage tracking.",
+  "I walked the client through my UI designs and built a prototype. I then implemented the screens in Flutter and connected the app to another team’s existing backend.",
+  "Employees can check their schedules, record driving time separately from time spent as a passenger and correct entries later.",
+  "I added run reports, mileage tracking and contacts. Employees can send order requests directly to the office.",
 ];
 
 const leaflets = [
@@ -60,7 +60,7 @@ export const RESUME_DATA: ResumeData = {
       start: "Mar 2025",
       end: "present",
       description:
-        "My first freelance project was with ONESTOPTRANSFORMATION. From March to around August 2025, I helped build the mobile and web apps for KI Navigator, a platform that helps employees develop their AI skills.\nI founded arlou in September 2025. As a Forward Deployed Engineer, I help companies use AI to automate routine tasks in the software their teams already work with. I also develop a Flutter app for a logistics company and still maintain Amgen’s Onkobutler app, which I helped build at bytabo.\nI built MensorAI to search my saved articles and videos, and I’m building Lumacite to track which brands AI recommends to buyers.",
+        "My first freelance project was with ONESTOPTRANSFORMATION. From March to around August 2025, I helped build the mobile and web apps for KI Navigator, a platform that helps employees develop their AI skills.\nI founded arlou in September 2025. As a Forward Deployed Engineer, I help companies use AI to automate routine tasks in the software their teams already work with.\nI was the sole designer and developer of a logistics company’s employee app. I guided the client from the first UI designs through a prototype to a working Flutter app.\nI still maintain Amgen’s Onkobutler app, which I helped build at bytabo.\nI built MensorAI to search my saved articles and videos, and I’m building Lumacite to track which brands AI recommends to buyers.",
       highlights: [
         logistics.join(" "),
         "I built ClaryAI, a Flutter app that offers AI-powered relationship advice. It’s available on the App Store.",
@@ -149,7 +149,7 @@ export const RESUME_DATA: ResumeData = {
       title: "Logistics employee app",
       techStack: ["Flutter", "Dart"],
       description:
-        "Employees can check their shifts, log time and mileage, fill out run reports, place orders and look up contacts.",
+        "I designed and built the Flutter app myself. One detail that mattered for time tracking was whether an employee was driving or riding along as a passenger.",
       kind: "client",
       details: logistics,
     },

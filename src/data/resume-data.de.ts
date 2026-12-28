@@ -1,9 +1,9 @@
 import type { ResumeData } from "./types";
 
 const logistics = [
-  "Ich habe die Mitarbeiter-App mit Flutter entwickelt und an das bestehende Backend eines anderen Teams angebunden.",
+  "Ich bin mit dem Kunden die UI-Entwürfe durchgegangen, habe einen Prototyp gebaut und die App an das bestehende Backend eines anderen Teams angebunden.",
   "Die Mitarbeitenden können ihren Dienstplan einsehen, Zeiten am Steuer und als Beifahrer getrennt erfassen und Einträge später korrigieren.",
-  "Dazu kamen Fahrtberichte, Mitarbeiterbestellungen, Kontakte und Kilometererfassung.",
+  "Sie können Fahrtberichte schreiben, Kilometer erfassen, Kontakte nachschlagen und Bestellanfragen ans Büro schicken.",
 ];
 
 const leaflets = [
@@ -60,7 +60,7 @@ export const RESUME_DATA_DE: ResumeData = {
       start: "März 2025",
       end: "heute",
       description:
-        "Mein erstes Projekt als Freiberufler war für ONESTOPTRANSFORMATION. Von März bis etwa August 2025 habe ich an der mobilen App und der Web-App für KI Navigator mitgearbeitet. Die Plattform hilft Mitarbeitenden, ihre KI-Kenntnisse auszubauen.\nIm September 2025 habe ich arlou gegründet. Als Forward Deployed Engineer helfe ich Unternehmen, Routineaufgaben mit KI direkt in der Software zu automatisieren, die ihre Teams schon nutzen. Ich entwickle auch eine Flutter-App für die Logistik und betreue seit meiner Zeit bei bytabo Onkobutler für Amgen.\nIch habe MensorAI entwickelt, um gespeicherte Artikel und Videos zu durchsuchen. Jetzt baue ich Lumacite, um zu sehen, welche Marken KI bei Kaufanfragen empfiehlt.",
+        "Mein erstes Projekt als Freiberufler war für ONESTOPTRANSFORMATION. Von März bis etwa August 2025 habe ich an der mobilen App und der Web-App für KI Navigator mitgearbeitet. Die Plattform hilft Mitarbeitenden, ihre KI-Kenntnisse auszubauen.\nIm September 2025 habe ich arlou gegründet. Als Forward Deployed Engineer helfe ich Unternehmen, Routineaufgaben mit KI direkt in der Software zu automatisieren, die ihre Teams schon nutzen.\nFür ein Logistikunternehmen habe ich die Mitarbeiter-App allein gestaltet und entwickelt, vom ersten UI-Entwurf über den Prototyp bis zur fertigen Flutter-App.\nSeit meiner Zeit bei bytabo betreue ich Onkobutler für Amgen.\nIch habe MensorAI entwickelt, um gespeicherte Artikel und Videos zu durchsuchen. Jetzt baue ich Lumacite, um zu sehen, welche Marken KI bei Kaufanfragen empfiehlt.",
       highlights: [
         logistics.join(" "),
         "Ich habe ClaryAI entwickelt, eine Flutter-App für KI-gestützte Beziehungstipps. Sie ist im App Store erhältlich.",
@@ -149,7 +149,7 @@ export const RESUME_DATA_DE: ResumeData = {
       title: "Mitarbeiter-App für die Logistik",
       techStack: ["Flutter", "Dart"],
       description:
-        "Die Mitarbeitenden können Schichten einsehen, Zeiten und Kilometer erfassen, Fahrtberichte schreiben, Bestellungen aufgeben und Kontakte nachschlagen.",
+        "Ich habe sowohl das Design als auch die Entwicklung in Flutter übernommen. In der Zeiterfassung können Mitarbeitende angeben, wann sie selbst gefahren und wann sie mitgefahren sind.",
       kind: "client",
       details: logistics,
     },
